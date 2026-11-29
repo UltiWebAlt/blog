@@ -25,7 +25,7 @@ jobs:
           distribution: temurin
           java-version: '21'
       - name: Qodana Scan
-        uses: JetBrains/qodana-action@v2026.2
+        uses: JetBrains/qodana-action@v2026.3
         with:
           args: --config .github/qodana.yaml --within-docker false
           # Run Maven on the configured JDK 21 runner instead of the linter container JDK.
